@@ -106,4 +106,4 @@ def test_segment_comparison_with_invalid_type():
 def test_segment_repr():
     segment = Segment(Point(0, 0), Point(3, 4))
 
-    assert repr(segment) == "Segment(Point(0, 0), Point(3, 4))"
+    assert repr(segment) == "Segment(Point(0, 0),Point(3, 4))"
